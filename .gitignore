@@ -65,3 +65,8 @@ logs/
 data/results_waveC/OWNER_GATE.json
 data/results_waveC/HEARTBEAT.json
 data/results_waveC/wavec.lock
+
+# Wave G: written by hand after the owner's yes, holds the organization id
+data/results_waveG/OWNER_GATE.json
+data/results_waveG/HEARTBEAT.json
+data/results_waveG/waveg.lock

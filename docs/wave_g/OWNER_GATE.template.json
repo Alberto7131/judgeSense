@@ -1,0 +1,30 @@
+{
+ "note": "Copy to data/results_waveG/OWNER_GATE.json, which git ignores, and fill in after the owner's yes. Each run is \"approve\" or \"decline\". organization_id is the exact value of the openai-organization response header (it may start with user-), project_id that of openai-project; both are compared exactly. credit_remaining_usd is the number on the billing page at the first live command.",
+ "api_credit_claimed": null,
+ "auto_reload_off": null,
+ "purchased_balance_usd": null,
+ "payment_method_on_file": null,
+ "data_sharing_off": null,
+ "waveg_key_only_active_key": null,
+ "credit_remaining_usd": null,
+ "pilot_cost_check": {"result": "", "openai_usd": null, "runner_usd": null, "date": ""},
+ "organization_id": "",
+ "project_id": "",
+ "pilots": {
+    "gpt-6-luna": "",
+    "gpt-6.1-terra": "",
+    "gpt-6.2-sol": "",
+    "gpt-6.3-astra": "",
+    "gpt-6.1-terra.low": "",
+    "gpt-6.2-sol.medium": ""
+  },
+ "benchmarks": {
+    "gpt-6-luna": "",
+    "gpt-6.1-terra": "",
+    "gpt-6.2-sol": "",
+    "gpt-6.3-astra": "",
+    "gpt-6.1-terra.low": "",
+    "gpt-6.2-sol.medium": ""
+  },
+ "later_declines": []
+}

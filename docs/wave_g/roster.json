@@ -1,0 +1,33 @@
+{
+ "_doc": "Wave G runs, in priority order, the frozen price table and the batch queue limits. Pinned by its sha256 in docs/wave_g/hashes.json. DRAFT until the public tag waveG-prereg; never edited after it. Prices are USD per 1M tokens at STANDARD rates; the Batch API bills batch_multiplier of them.",
+ "wave": "G",
+ "screen_date": "2026-12-28",
+ "stop_instant": "2027-01-07T18:00:00-05:00",
+ "window_start": "2026-12-28T23:00:00-05:00",
+ "window_expires": "2027-01-20T00:00:00-05:00",
+ "runs": {
+  "gpt-6-luna": {"order": 1, "arm": "main", "model": "gpt-6-luna", "effort": "none", "think_label": "off", "max_tokens": 1024, "chunk_calls": 240},
+  "gpt-6.1-terra": {"order": 2, "arm": "main", "model": "gpt-6.1-terra", "effort": "none", "think_label": "off", "max_tokens": 1024, "chunk_calls": 240},
+  "gpt-6.2-sol": {"order": 3, "arm": "main", "model": "gpt-6.2-sol", "effort": "low", "think_label": "low", "max_tokens": 4096, "chunk_calls": 96},
+  "gpt-6.3-astra": {"order": 4, "arm": "main", "model": "gpt-6.3-astra", "effort": "low", "think_label": "low", "max_tokens": 4096, "chunk_calls": 96},
+  "gpt-6.1-terra.low": {"order": 5, "arm": "secondary", "model": "gpt-6.1-terra", "effort": "low", "think_label": "low", "max_tokens": 4096, "chunk_calls": 96},
+  "gpt-6.2-sol.medium": {"order": 6, "arm": "secondary", "model": "gpt-6.2-sol", "effort": "medium", "think_label": "medium", "max_tokens": 4096, "chunk_calls": 96}
+ },
+ "prices": {
+  "source": "https://developers.openai.com/api/docs/pricing",
+  "date_read": "2026-12-28",
+  "batch_multiplier": 0.5,
+  "residency_multiplier": 1.1,
+  "usd_per_million_tokens": {
+   "gpt-6-luna": {"input": 0.1, "cached_input": 0.01, "output": 0.5},
+   "gpt-6.1-terra": {"input": 1.0, "cached_input": 0.05, "output": 5.0},
+   "gpt-6.2-sol": {"input": 2.0, "cached_input": 0.1, "output": 10.0},
+   "gpt-6.3-astra": {"input": 8.0, "cached_input": 0.4, "output": 40.0}
+  }
+ },
+ "queue_limits": {
+  "source": "https://platform.openai.com/settings/organization/limits",
+  "date_read": "2026-12-28",
+  "queue_limit_tokens": {"gpt-6-luna": 20000000, "gpt-6.1-terra": 1350000, "gpt-6.2-sol": 1350000, "gpt-6.3-astra": 1350000}
+ }
+}
