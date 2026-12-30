@@ -128,5 +128,10 @@
     "github": "todos125m",
     "what": "Dataset hashes in the scorer's JSON report",
     "link": "https://github.com/rohithreddybc/judgeSense/pull/102"
+  },
+  {
+    "github": "Sinan2114",
+    "what": "Scorer accepts CSV files",
+    "link": "https://github.com/rohithreddybc/judgeSense/pull/104"
   }
 ]
