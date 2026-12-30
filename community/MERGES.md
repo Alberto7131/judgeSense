@@ -4,7 +4,7 @@ Everything merged from people other than the maintainer. This page updates itsel
 
 | Merged | People | Runs | Code or docs |
 |---|---|---|---|
-| 13 | 11 | 2 | 11 |
+| 14 | 12 | 2 | 12 |
 
 | # | Date (UTC) | Person | Kind | What | Link |
 |---|---|---|---|---|---|
@@ -21,5 +21,6 @@ Everything merged from people other than the maintainer. This page updates itsel
 | 11 | 2026-12-30 | [Prjhage](https://github.com/Prjhage) | code or docs | Reject missing --root folders in the board command | [#71](https://github.com/rohithreddybc/judgeSense/pull/71) |
 | 12 | 2026-12-30 | [tommie-04](https://github.com/tommie-04) | code or docs | Fix scorer CLI validation for nonpositive bootstrap counts | [#73](https://github.com/rohithreddybc/judgeSense/pull/73) |
 | 13 | 2026-12-30 | [shubham17290](https://github.com/shubham17290) | code or docs | Add --markdown table output to the scorer | [#76](https://github.com/rohithreddybc/judgeSense/pull/76) |
+| 14 | 2026-12-30 | [arry043](https://github.com/arry043) | code or docs | fix(scorer): accept prediction files saved with a UTF-8 BOM | [#77](https://github.com/rohithreddybc/judgeSense/pull/77) |
 
 Want to be next? [Add a run](../CONTRIBUTE_WITH_AI.md) or pick a [starter issue](https://github.com/rohithreddybc/judgeSense/labels/good%20first%20issue).

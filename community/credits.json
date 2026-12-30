@@ -63,5 +63,10 @@
     "github": "shubham17290",
     "what": "Scorer prints a Markdown table",
     "link": "https://github.com/rohithreddybc/judgeSense/pull/76"
+  },
+  {
+    "github": "arry043",
+    "what": "Scorer accepts files saved with a UTF-8 byte order mark",
+    "link": "https://github.com/rohithreddybc/judgeSense/pull/77"
   }
 ]
