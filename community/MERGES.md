@@ -4,7 +4,7 @@ Everything merged from people other than the maintainer. This page updates itsel
 
 | Merged | People | Runs | Code or docs |
 |---|---|---|---|
-| 19 | 15 | 3 | 16 |
+| 20 | 15 | 4 | 16 |
 
 | # | Date (UTC) | Person | Kind | What | Link |
 |---|---|---|---|---|---|
@@ -27,5 +27,6 @@ Everything merged from people other than the maintainer. This page updates itsel
 | 17 | 2026-12-30 | [Aaryandaksh007](https://github.com/Aaryandaksh007) | run | Add Muse Spark share 2 run | [#85](https://github.com/rohithreddybc/judgeSense/pull/85) |
 | 18 | 2026-12-30 | [Enrilefty](https://github.com/Enrilefty) | code or docs | Report one-sided repeat coverage in scorer output | [#86](https://github.com/rohithreddybc/judgeSense/pull/86) |
 | 19 | 2026-12-30 | [Enrilefty](https://github.com/Enrilefty) | code or docs | Run a share through Antigravity CLI | [#91](https://github.com/rohithreddybc/judgeSense/pull/91) |
+| 20 | 2026-12-30 | [Enrilefty](https://github.com/Enrilefty) | run | Community run: antigravity-default--enrilefty--s1 | [#92](https://github.com/rohithreddybc/judgeSense/pull/92) |
 
 Want to be next? [Add a run](../CONTRIBUTE_WITH_AI.md) or pick a [starter issue](https://github.com/rohithreddybc/judgeSense/labels/good%20first%20issue).

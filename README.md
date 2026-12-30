@@ -21,7 +21,7 @@ If your AI says it can't open links, open [this text](community/ask/s1w2.txt), p
 
 | | Person | University or company | Added |
 |---|---|---|---|
-| <img src="https://github.com/Enrilefty.png?size=64" width="32" alt=""> | [Enrilefty](https://github.com/Enrilefty) |  | [code or docs #86](https://github.com/rohithreddybc/judgeSense/pull/86), [code or docs #91](https://github.com/rohithreddybc/judgeSense/pull/91) |
+| <img src="https://github.com/Enrilefty.png?size=64" width="32" alt=""> | [Enrilefty](https://github.com/Enrilefty) |  | [code or docs #86](https://github.com/rohithreddybc/judgeSense/pull/86), [code or docs #91](https://github.com/rohithreddybc/judgeSense/pull/91), [run #92](https://github.com/rohithreddybc/judgeSense/pull/92) |
 | <img src="https://github.com/Aaryandaksh007.png?size=64" width="32" alt=""> | [Aaryandaksh007](https://github.com/Aaryandaksh007) |  | [code or docs #65](https://github.com/rohithreddybc/judgeSense/pull/65), [run #85](https://github.com/rohithreddybc/judgeSense/pull/85) |
 | <img src="https://github.com/Imraanabdalla.png?size=64" width="32" alt=""> | [Imraanabdalla](https://github.com/Imraanabdalla) |  | [code or docs #82](https://github.com/rohithreddybc/judgeSense/pull/82) |
 | <img src="https://github.com/Tushar7777op.png?size=64" width="32" alt=""> | [Tushar7777op](https://github.com/Tushar7777op) |  | [code or docs #80](https://github.com/rohithreddybc/judgeSense/pull/80) |
@@ -44,6 +44,7 @@ A model gets its score once 4 different shares are in. Every run counts, and rep
 
 | Model | Shares in | Still needed for a score | Run by |
 |---|---|---|---|
+| antigravity-default (antigravity) | 1 of 10 | 3 | Enrilefty |
 | haiku (claude) | 1 of 10 | 3 | rohithreddybc |
 | muse-spark-1.3 (manual) | 1 of 10 | 3 | Aaryandaksh007 |
 | qwen3:8b | 1 of 10 | 3 | beartester34 |

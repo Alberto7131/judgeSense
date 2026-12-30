@@ -32,6 +32,23 @@
   ],
   "judges": [
     {
+      "app": "antigravity",
+      "mode": "app",
+      "model": "antigravity-default",
+      "model_revision": "unknown",
+      "people": [
+        "Enrilefty"
+      ],
+      "quantization": "",
+      "reproductions": [],
+      "scores": null,
+      "shares": [
+        1
+      ],
+      "thinking": "app-default",
+      "unparseable": 0.0
+    },
+    {
       "app": "claude",
       "mode": "app",
       "model": "haiku",
@@ -654,9 +671,72 @@
   ],
   "people_by_found_via": {
     "found_it": 1,
-    "not_said": 2
+    "not_said": 3
   },
   "runs": [
+    {
+      "ai_assistance": "full",
+      "app": "antigravity",
+      "calls": [
+        {
+          "input_tokens": 18245,
+          "model_reported": null,
+          "ms": 23352,
+          "output_tokens": 6109,
+          "reply_sha256": "ea477d7d6aaaa7fdc84cbe8a620550cdb224d0c12badbe84cf30dae584056685"
+        },
+        {
+          "input_tokens": 18350,
+          "model_reported": null,
+          "ms": 52240,
+          "output_tokens": 7436,
+          "reply_sha256": "7861c255a86d77810a0f692927208c12b7283ce419c3d564ad8e3d6ef6c83dad"
+        },
+        {
+          "input_tokens": 18250,
+          "model_reported": null,
+          "ms": 57776,
+          "output_tokens": 7241,
+          "reply_sha256": "2d2efbb9ab9881f32e44e75b64b0e61ab146ae507ed287ca422fb027c018abe3"
+        },
+        {
+          "input_tokens": 18354,
+          "model_reported": null,
+          "ms": 23125,
+          "output_tokens": 6536,
+          "reply_sha256": "0ddb4f5dd2644caa4a4143e4ce4ba5572f0727c89f1d401508e31aec2b462393"
+        }
+      ],
+      "company": "",
+      "data_sha256": {
+        "coherence": "71652eec3ab2de3b34bf5b9589596059c45144d237a93f5a5e0db9ac4dd49281",
+        "factuality": "ea9af731371288b65a9fa0fe0a9a89582063925c7863d8024ddb50d3d6a95cbc"
+      },
+      "finished_at": "2026-12-30T09:48:28Z",
+      "found_via": "not_said",
+      "github": "Enrilefty",
+      "hardware": "",
+      "harness_version": "0.1.0",
+      "id": "antigravity-default--enrilefty--s1",
+      "max_tokens": null,
+      "mode": "app",
+      "model": "antigravity-default",
+      "model_revision": "unknown",
+      "notes": "",
+      "quantization": "",
+      "schema_version": 1,
+      "seed": null,
+      "server": "",
+      "server_version": "",
+      "set": "share",
+      "share": 1,
+      "started_at": "2026-12-30T09:45:52Z",
+      "system_prompt_sha256": "25972df1c2c4ce992a59450de9ce48b5b7d1b40af671375aec1565cea33024a3",
+      "temperature": null,
+      "thinking": "app-default",
+      "university": "",
+      "vendor_tie": false
+    },
     {
       "ai_assistance": "none",
       "app": "claude",
