@@ -73,5 +73,10 @@
     "github": "Tushar7777op",
     "what": "Scorer refuses a folder given to --json",
     "link": "https://github.com/rohithreddybc/judgeSense/pull/80"
+  },
+  {
+    "github": "Imraanabdalla",
+    "what": "Scorer reports rows missing decision_a or decision_b",
+    "link": "https://github.com/rohithreddybc/judgeSense/pull/82"
   }
 ]

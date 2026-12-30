@@ -7,6 +7,7 @@
 | [beartester34](https://github.com/beartester34) |  | firstlightdog.com | 1 | 0 | [qwen3-8b--beartester34--s1](results/qwen3-8b--beartester34--s1/), [Community reviewer](https://github.com/rohithreddybc/judgeSense/issues/2), [Independent rerun that led to a correction in ERRATA.md](https://github.com/rohithreddybc/judgeSense/issues/2) |
 | [borasarii](https://github.com/borasarii) |  |  | 0 | 0 | [Scorer now reports duplicate pair&#95;ids](https://github.com/rohithreddybc/judgeSense/pull/16) |
 | [crypto09killer](https://github.com/crypto09killer) |  |  | 0 | 0 | [Scorer shows how many rows have repeats and warns when only some do](https://github.com/rohithreddybc/judgeSense/pull/55) |
+| [Imraanabdalla](https://github.com/Imraanabdalla) |  |  | 0 | 0 | [Scorer reports rows missing decision&#95;a or decision&#95;b](https://github.com/rohithreddybc/judgeSense/pull/82) |
 | [ModiVanshN](https://github.com/ModiVanshN) |  |  | 0 | 0 | [Scorer explains why nothing was scored](https://github.com/rohithreddybc/judgeSense/pull/64) |
 | [neilangelomartinez](https://github.com/neilangelomartinez) | not given |  | 0 | 0 | [Scorer names the broken line in a predictions file](https://github.com/rohithreddybc/judgeSense/pull/46), [answer set gpt-6.3-astra, s1w1](https://github.com/rohithreddybc/judgeSense/issues/47) |
 | [Prjhage](https://github.com/Prjhage) |  |  | 0 | 0 | [Board refuses a folder that doesn't exist](https://github.com/rohithreddybc/judgeSense/pull/71) |
