@@ -173,5 +173,10 @@
     "github": "santhil-cyber",
     "what": "Community tool prints its version",
     "link": "https://github.com/rohithreddybc/judgeSense/pull/111"
+  },
+  {
+    "github": "santhil-cyber",
+    "what": "suggest prints the model list as JSON",
+    "link": "https://github.com/rohithreddybc/judgeSense/pull/110"
   }
 ]
