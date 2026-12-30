@@ -58,5 +58,10 @@
     "github": "tommie-04",
     "what": "Scorer refuses a bootstrap count below 1",
     "link": "https://github.com/rohithreddybc/judgeSense/pull/73"
+  },
+  {
+    "github": "shubham17290",
+    "what": "Scorer prints a Markdown table",
+    "link": "https://github.com/rohithreddybc/judgeSense/pull/76"
   }
 ]
