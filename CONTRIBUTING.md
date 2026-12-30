@@ -17,6 +17,7 @@ If your AI says it can't open links, open [this text](community/ask/s1w2.txt), p
 
 | | Person | University or company | Added |
 |---|---|---|---|
+| <img src="https://github.com/crypto09killer.png?size=64" width="32" alt=""> | [crypto09killer](https://github.com/crypto09killer) |  | [code or docs #55](https://github.com/rohithreddybc/judgeSense/pull/55), [code or docs #63](https://github.com/rohithreddybc/judgeSense/pull/63) |
 | <img src="https://github.com/litil22.png?size=64" width="32" alt=""> | [litil22](https://github.com/litil22) |  | [code or docs #60](https://github.com/rohithreddybc/judgeSense/pull/60) |
 | <img src="https://github.com/Sinan2114.png?size=64" width="32" alt=""> | [Sinan2114](https://github.com/Sinan2114) |  | [code or docs #103](https://github.com/rohithreddybc/judgeSense/pull/103), [code or docs #104](https://github.com/rohithreddybc/judgeSense/pull/104), [code or docs #105](https://github.com/rohithreddybc/judgeSense/pull/105) |
 | <img src="https://github.com/todos125m.png?size=64" width="32" alt=""> | [todos125m](https://github.com/todos125m) |  | [code or docs #102](https://github.com/rohithreddybc/judgeSense/pull/102) |
@@ -34,7 +35,6 @@ If your AI says it can't open links, open [this text](community/ask/s1w2.txt), p
 | <img src="https://github.com/ModiVanshN.png?size=64" width="32" alt=""> | [ModiVanshN](https://github.com/ModiVanshN) |  | [code or docs #64](https://github.com/rohithreddybc/judgeSense/pull/64) |
 | <img src="https://github.com/Zenerplayz.png?size=64" width="32" alt=""> | [Zenerplayz](https://github.com/Zenerplayz) |  | [code or docs #61](https://github.com/rohithreddybc/judgeSense/pull/61) |
 | <img src="https://github.com/SuNeK9.png?size=64" width="32" alt=""> | [SuNeK9](https://github.com/SuNeK9) |  | [code or docs #58](https://github.com/rohithreddybc/judgeSense/pull/58) |
-| <img src="https://github.com/crypto09killer.png?size=64" width="32" alt=""> | [crypto09killer](https://github.com/crypto09killer) |  | [code or docs #55](https://github.com/rohithreddybc/judgeSense/pull/55) |
 | <img src="https://github.com/neilangelomartinez.png?size=64" width="32" alt=""> | [neilangelomartinez](https://github.com/neilangelomartinez) |  | [code or docs #46](https://github.com/rohithreddybc/judgeSense/pull/46), [run #47](https://github.com/rohithreddybc/judgeSense/issues/47) |
 | <img src="https://github.com/borasarii.png?size=64" width="32" alt=""> | [borasarii](https://github.com/borasarii) |  | [code or docs #16](https://github.com/rohithreddybc/judgeSense/pull/16) |
 | <img src="https://github.com/beartester34.png?size=64" width="32" alt=""> | [beartester34](https://github.com/beartester34) | firstlightdog.com | [run #15](https://github.com/rohithreddybc/judgeSense/pull/15) |

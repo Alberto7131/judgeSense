@@ -143,5 +143,10 @@
     "github": "litil22",
     "what": "Clear message when a run folder doesn't exist",
     "link": "https://github.com/rohithreddybc/judgeSense/pull/60"
+  },
+  {
+    "github": "crypto09killer",
+    "what": "Script that turns an Inspect log into a community run",
+    "link": "https://github.com/rohithreddybc/judgeSense/pull/63"
   }
 ]
