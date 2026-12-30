@@ -43,5 +43,10 @@
     "github": "Aaryandaksh007",
     "what": "Community tool says how to install numpy",
     "link": "https://github.com/rohithreddybc/judgeSense/pull/65"
+  },
+  {
+    "github": "shubham17290",
+    "what": "Scorer counts rows with no pair_id separately",
+    "link": "https://github.com/rohithreddybc/judgeSense/pull/68"
   }
 ]
