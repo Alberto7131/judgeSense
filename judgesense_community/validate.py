@@ -183,8 +183,8 @@ def check_submission(sub: dict, folder_name: str, author: str | None, allow_smok
     else:
         if any(sub[k] is not None for k in ("temperature", "seed", "max_tokens")) or sub["thinking"] != "app-default":
             errors.append('app runs need null temperature, seed and max_tokens and thinking "app-default"')
-        if mode == "app" and sub["app"] not in ("claude", "codex"):
-            errors.append("app must be claude or codex")
+        if mode == "app" and sub["app"] not in ("claude", "codex", "antigravity"):
+            errors.append("app must be claude, codex or antigravity")
         if mode == "manual" and not str(sub["app"]).strip():
             errors.append("app must name the assistant you used")
         calls = sub["calls"]

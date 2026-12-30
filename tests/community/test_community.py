@@ -210,6 +210,17 @@ def test_app_mode(tmp_path, monkeypatch):
     assert "copy" in validate.validate_dir(other, "bob", folder.parent)[0]
 
 
+@pytest.mark.parametrize("app", sorted(apps.ADAPTERS))
+def test_checker_accepts_every_adapter(app, tmp_path, monkeypatch):
+    def fake(model, prompt, workdir):
+        return {"text": answer_all(prompt, 0), "model_reported": None, "input_tokens": None,
+                "output_tokens": None, "ms": 1000}
+
+    monkeypatch.setitem(apps.ADAPTERS, app, fake)
+    folder = run.run("app", "", "Alice", share=2, app=app, root=tmp_path, progress=quiet)
+    assert validate.validate_dir(folder, "alice", folder.parent) == []
+
+
 def test_parse_tolerant_and_by_id():
     ids = ["item-01", "item-02", "item-03", "item-04"]
     got, missing = batch.parse('Sure!\n```json\n\n{\u201cid\u201d: \u201citem-02\u201d, \u201canswer\u201d: \u201cNO\u201d}\n'
