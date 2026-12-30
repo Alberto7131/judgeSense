@@ -2,7 +2,7 @@
 
 These are exploratory community runs. They are separate from the paper and its results.
 
-So far: 3 people, 3 runs, 0 universities and 1 company. Add yours: [CONTRIBUTE_WITH_AI.md](../CONTRIBUTE_WITH_AI.md).
+So far: 4 people, 4 runs, 0 universities and 1 company. Add yours: [CONTRIBUTE_WITH_AI.md](../CONTRIBUTE_WITH_AI.md).
 
 ## Who ran what
 
@@ -10,12 +10,14 @@ People type in their own university and company. Every run is a personal contrib
 
 | Person | University | Company | Judge | Share | Data |
 |---|---|---|---|---|---|
+| [Aaryandaksh007](https://github.com/Aaryandaksh007) | not given |  | muse-spark-1.3 (manual) | 2 | [files](results/muse-spark-1.3--aaryandaksh007--s2/) |
 | [beartester34](https://github.com/beartester34) |  | firstlightdog.com | qwen3:8b | 1 | [files](results/qwen3-8b--beartester34--s1/) |
 | [rohithreddybc](https://github.com/rohithreddybc) | not given |  | haiku (claude) | 1 | [files](results/haiku--rohithreddybc--s1/) |
 
 ## Shares needed
 
 - haiku (claude): 3 more shares until it gets a score. Open shares: 2, 3, 4, 5, 6, 7, 8, 9, 10.
+- muse-spark-1.3 (manual): 3 more shares until it gets a score. Open shares: 1, 3, 4, 5, 6, 7, 8, 9, 10.
 - qwen3:8b: 3 more shares until it gets a score. Open shares: 2, 3, 4, 5, 6, 7, 8, 9, 10.
 
 ## How to read this
@@ -38,6 +40,7 @@ Apps get 50 items per prompt and use their own settings. An earlier test in this
 | Judge | App | Factuality | Coherence | Shares | Unparseable | Reproductions | Run by |
 |---|---|---|---|---|---|---|---|
 | haiku | claude | 1 of 10 shares | 1 of 10 shares | 1 of 10 shares | 0.0% | none yet | [rohithreddybc](https://github.com/rohithreddybc) |
+| muse-spark-1.3 | manual | 1 of 10 shares | 1 of 10 shares | 1 of 10 shares | 0.0% | none yet | [Aaryandaksh007](https://github.com/Aaryandaksh007) |
 
 ## One-paste answer sets
 

@@ -4,7 +4,7 @@ Everything merged from people other than the maintainer. This page updates itsel
 
 | Merged | People | Runs | Code or docs |
 |---|---|---|---|
-| 16 | 14 | 2 | 14 |
+| 17 | 14 | 2 | 15 |
 
 | # | Date (UTC) | Person | Kind | What | Link |
 |---|---|---|---|---|---|
@@ -24,5 +24,6 @@ Everything merged from people other than the maintainer. This page updates itsel
 | 14 | 2026-12-30 | [arry043](https://github.com/arry043) | code or docs | fix(scorer): accept prediction files saved with a UTF-8 BOM | [#77](https://github.com/rohithreddybc/judgeSense/pull/77) |
 | 15 | 2026-12-30 | [Tushar7777op](https://github.com/Tushar7777op) | code or docs | fix(scorer): clear error when --json points to a folder | [#80](https://github.com/rohithreddybc/judgeSense/pull/80) |
 | 16 | 2026-12-30 | [Imraanabdalla](https://github.com/Imraanabdalla) | code or docs | Report scored rows missing decision&#95;a or decision&#95;b | [#82](https://github.com/rohithreddybc/judgeSense/pull/82) |
+| 17 | 2026-12-30 | [Aaryandaksh007](https://github.com/Aaryandaksh007) | code or docs | Add Muse Spark share 2 run | [#85](https://github.com/rohithreddybc/judgeSense/pull/85) |
 
 Want to be next? [Add a run](../CONTRIBUTE_WITH_AI.md) or pick a [starter issue](https://github.com/rohithreddybc/judgeSense/labels/good%20first%20issue).
