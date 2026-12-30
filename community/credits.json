@@ -113,5 +113,10 @@
     "github": "devyansh7887",
     "what": "OpenCode adapter",
     "link": "https://github.com/rohithreddybc/judgeSense/pull/98"
+  },
+  {
+    "github": "devyansh7887",
+    "what": "Check for near-identical v2 relevance passages",
+    "link": "https://github.com/rohithreddybc/judgeSense/pull/101"
   }
 ]
