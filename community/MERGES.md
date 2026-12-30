@@ -4,7 +4,7 @@ Everything merged from people other than the maintainer. This page updates itsel
 
 | Merged | People | Runs | Code or docs |
 |---|---|---|---|
-| 31 | 20 | 5 | 26 |
+| 32 | 21 | 5 | 27 |
 
 | # | Date (UTC) | Person | Kind | What | Link |
 |---|---|---|---|---|---|
@@ -39,5 +39,6 @@ Everything merged from people other than the maintainer. This page updates itsel
 | 29 | 2026-12-30 | [todos125m](https://github.com/todos125m) | code or docs | Record normalized dataset hashes in scorer JSON | [#102](https://github.com/rohithreddybc/judgeSense/pull/102) |
 | 30 | 2026-12-30 | [Sinan2114](https://github.com/Sinan2114) | code or docs | Score CSV predictions alongside JSON Lines | [#104](https://github.com/rohithreddybc/judgeSense/pull/104) |
 | 31 | 2026-12-30 | [Sinan2114](https://github.com/Sinan2114) | code or docs | Add Turkish instructions to the mobile contribution page | [#105](https://github.com/rohithreddybc/judgeSense/pull/105) |
+| 32 | 2026-12-30 | [litil22](https://github.com/litil22) | code or docs | Distinguish missing submission folders from links and files | [#60](https://github.com/rohithreddybc/judgeSense/pull/60) |
 
 Want to be next? [Add a run](../CONTRIBUTE_WITH_AI.md) or pick a [starter issue](https://github.com/rohithreddybc/judgeSense/labels/good%20first%20issue).

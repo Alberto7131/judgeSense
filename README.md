@@ -17,10 +17,11 @@ If your AI says it can't open links, open [this text](community/ask/s1w2.txt), p
 
 ### Contributors
 
-**20 people have joined so far.**
+**21 people have joined so far.**
 
 | | Person | University or company | Added |
 |---|---|---|---|
+| <img src="https://github.com/litil22.png?size=64" width="32" alt=""> | [litil22](https://github.com/litil22) |  | [code or docs #60](https://github.com/rohithreddybc/judgeSense/pull/60) |
 | <img src="https://github.com/Sinan2114.png?size=64" width="32" alt=""> | [Sinan2114](https://github.com/Sinan2114) |  | [code or docs #103](https://github.com/rohithreddybc/judgeSense/pull/103), [code or docs #104](https://github.com/rohithreddybc/judgeSense/pull/104), [code or docs #105](https://github.com/rohithreddybc/judgeSense/pull/105) |
 | <img src="https://github.com/todos125m.png?size=64" width="32" alt=""> | [todos125m](https://github.com/todos125m) |  | [code or docs #102](https://github.com/rohithreddybc/judgeSense/pull/102) |
 | <img src="https://github.com/devyansh7887.png?size=64" width="32" alt=""> | [devyansh7887](https://github.com/devyansh7887) |  | [code or docs #94](https://github.com/rohithreddybc/judgeSense/pull/94), [code or docs #98](https://github.com/rohithreddybc/judgeSense/pull/98), [run #100](https://github.com/rohithreddybc/judgeSense/pull/100), [code or docs #101](https://github.com/rohithreddybc/judgeSense/pull/101) |
