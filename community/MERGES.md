@@ -4,7 +4,7 @@ Everything merged from people other than the maintainer. This page updates itsel
 
 | Merged | People | Runs | Code or docs |
 |---|---|---|---|
-| 33 | 21 | 5 | 28 |
+| 34 | 22 | 5 | 29 |
 
 | # | Date (UTC) | Person | Kind | What | Link |
 |---|---|---|---|---|---|
@@ -41,5 +41,6 @@ Everything merged from people other than the maintainer. This page updates itsel
 | 31 | 2026-12-30 | [Sinan2114](https://github.com/Sinan2114) | code or docs | Add Turkish instructions to the mobile contribution page | [#105](https://github.com/rohithreddybc/judgeSense/pull/105) |
 | 32 | 2026-12-30 | [litil22](https://github.com/litil22) | code or docs | Distinguish missing submission folders from links and files | [#60](https://github.com/rohithreddybc/judgeSense/pull/60) |
 | 33 | 2026-12-30 | [crypto09killer](https://github.com/crypto09killer) | code or docs | Convert an Inspect log into a community submission folder | [#63](https://github.com/rohithreddybc/judgeSense/pull/63) |
+| 34 | 2026-12-30 | [santhil-cyber](https://github.com/santhil-cyber) | code or docs | Prevent &#96;--json&#96; from overwriting predictions | [#106](https://github.com/rohithreddybc/judgeSense/pull/106) |
 
 Want to be next? [Add a run](../CONTRIBUTE_WITH_AI.md) or pick a [starter issue](https://github.com/rohithreddybc/judgeSense/labels/good%20first%20issue).
