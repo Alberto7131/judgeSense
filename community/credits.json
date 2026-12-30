@@ -33,5 +33,10 @@
     "github": "Zenerplayz",
     "what": "Scorer separates changed answers from unreadable ones",
     "link": "https://github.com/rohithreddybc/judgeSense/pull/61"
+  },
+  {
+    "github": "ModiVanshN",
+    "what": "Scorer explains why nothing was scored",
+    "link": "https://github.com/rohithreddybc/judgeSense/pull/64"
   }
 ]
