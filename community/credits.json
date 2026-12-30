@@ -83,5 +83,10 @@
     "github": "Enrilefty",
     "what": "Scorer reports rows with a repeat for only one wording",
     "link": "https://github.com/rohithreddybc/judgeSense/pull/86"
+  },
+  {
+    "github": "Enrilefty",
+    "what": "Antigravity CLI adapter",
+    "link": "https://github.com/rohithreddybc/judgeSense/pull/91"
   }
 ]

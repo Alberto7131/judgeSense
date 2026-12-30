@@ -17,7 +17,7 @@ If your AI says it can't open links, open [this text](community/ask/s1w2.txt), p
 
 | | Person | University or company | Added |
 |---|---|---|---|
-| <img src="https://github.com/Enrilefty.png?size=64" width="32" alt=""> | [Enrilefty](https://github.com/Enrilefty) |  | [code or docs #86](https://github.com/rohithreddybc/judgeSense/pull/86) |
+| <img src="https://github.com/Enrilefty.png?size=64" width="32" alt=""> | [Enrilefty](https://github.com/Enrilefty) |  | [code or docs #86](https://github.com/rohithreddybc/judgeSense/pull/86), [code or docs #91](https://github.com/rohithreddybc/judgeSense/pull/91) |
 | <img src="https://github.com/Aaryandaksh007.png?size=64" width="32" alt=""> | [Aaryandaksh007](https://github.com/Aaryandaksh007) |  | [code or docs #65](https://github.com/rohithreddybc/judgeSense/pull/65), [run #85](https://github.com/rohithreddybc/judgeSense/pull/85) |
 | <img src="https://github.com/Imraanabdalla.png?size=64" width="32" alt=""> | [Imraanabdalla](https://github.com/Imraanabdalla) |  | [code or docs #82](https://github.com/rohithreddybc/judgeSense/pull/82) |
 | <img src="https://github.com/Tushar7777op.png?size=64" width="32" alt=""> | [Tushar7777op](https://github.com/Tushar7777op) |  | [code or docs #80](https://github.com/rohithreddybc/judgeSense/pull/80) |
