@@ -158,5 +158,10 @@
     "github": "crick137",
     "what": "Scorer says how to install numpy when it's missing",
     "link": "https://github.com/rohithreddybc/judgeSense/pull/108"
+  },
+  {
+    "github": "santhil-cyber",
+    "what": "Scorer creates missing folders for the JSON report",
+    "link": "https://github.com/rohithreddybc/judgeSense/pull/107"
   }
 ]
