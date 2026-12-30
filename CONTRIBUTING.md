@@ -68,7 +68,7 @@ Community runs are kept apart from the paper's results. They are exploratory, an
    python -m pytest tests/ -q --ignore=tests/test_factuality_jss.py --ignore=tests/test_pair_overlap.py --ignore=tests/test_per_template.py --ignore=tests/test_t4_audit.py
    ```
    The four ignored files need raw API outputs that are not in the repository.
-4. Open a pull request that says what changed and how you checked it. A maintainer reviews all code by hand.
+4. Open a pull request that says what changed and how you checked it. Keep the two permission lines at the bottom of the form and tick them if you agree, because we can't merge without them. All code is reviewed before it's merged.
 
 Please leave `data/`, `src/`, `paper/`, the pre-registration documents and `ERRATA.md` as they are. Running studies depend on their exact contents, so changes there are declined automatically. If you find a mistake in one of them, open an issue. Those reports are very welcome.
 
