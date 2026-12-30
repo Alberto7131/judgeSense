@@ -4,7 +4,7 @@ Everything merged from people other than the maintainer. This page updates itsel
 
 | Merged | People | Runs | Code or docs |
 |---|---|---|---|
-| 25 | 18 | 4 | 21 |
+| 26 | 18 | 5 | 21 |
 
 | # | Date (UTC) | Person | Kind | What | Link |
 |---|---|---|---|---|---|
@@ -33,5 +33,6 @@ Everything merged from people other than the maintainer. This page updates itsel
 | 23 | 2026-12-30 | [ame-ml-ai](https://github.com/ame-ml-ai) | code or docs | Keep redirected scorer output readable on cp1252 streams | [#62](https://github.com/rohithreddybc/judgeSense/pull/62) |
 | 24 | 2026-12-30 | [Prjhage](https://github.com/Prjhage) | code or docs | Accept whole decimal scores for coherence without rounding | [#95](https://github.com/rohithreddybc/judgeSense/pull/95) |
 | 25 | 2026-12-30 | [devyansh7887](https://github.com/devyansh7887) | code or docs | Run JudgeSense shares through OpenCode | [#98](https://github.com/rohithreddybc/judgeSense/pull/98) |
+| 26 | 2026-12-30 | [devyansh7887](https://github.com/devyansh7887) | run | Community run: local-qwen2.5-coder-7b-instruct-q4&#95;k&#95;m--devyansh7887--s6 | [#100](https://github.com/rohithreddybc/judgeSense/pull/100) |
 
 Want to be next? [Add a run](../CONTRIBUTE_WITH_AI.md) or pick a [starter issue](https://github.com/rohithreddybc/judgeSense/labels/good%20first%20issue).
