@@ -153,5 +153,10 @@
     "github": "santhil-cyber",
     "what": "Scorer won't overwrite the predictions file",
     "link": "https://github.com/rohithreddybc/judgeSense/pull/106"
+  },
+  {
+    "github": "crick137",
+    "what": "Scorer says how to install numpy when it's missing",
+    "link": "https://github.com/rohithreddybc/judgeSense/pull/108"
   }
 ]

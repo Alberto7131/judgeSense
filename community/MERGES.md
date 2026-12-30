@@ -4,7 +4,7 @@ Everything merged from people other than the maintainer. This page updates itsel
 
 | Merged | People | Runs | Code or docs |
 |---|---|---|---|
-| 34 | 22 | 5 | 29 |
+| 35 | 23 | 5 | 30 |
 
 | # | Date (UTC) | Person | Kind | What | Link |
 |---|---|---|---|---|---|
@@ -42,5 +42,6 @@ Everything merged from people other than the maintainer. This page updates itsel
 | 32 | 2026-12-30 | [litil22](https://github.com/litil22) | code or docs | Distinguish missing submission folders from links and files | [#60](https://github.com/rohithreddybc/judgeSense/pull/60) |
 | 33 | 2026-12-30 | [crypto09killer](https://github.com/crypto09killer) | code or docs | Convert an Inspect log into a community submission folder | [#63](https://github.com/rohithreddybc/judgeSense/pull/63) |
 | 34 | 2026-12-30 | [santhil-cyber](https://github.com/santhil-cyber) | code or docs | Prevent &#96;--json&#96; from overwriting predictions | [#106](https://github.com/rohithreddybc/judgeSense/pull/106) |
+| 35 | 2026-12-30 | [crick137](https://github.com/crick137) | code or docs | fix(scorer): print install hint when numpy is missing | [#108](https://github.com/rohithreddybc/judgeSense/pull/108) |
 
 Want to be next? [Add a run](../CONTRIBUTE_WITH_AI.md) or pick a [starter issue](https://github.com/rohithreddybc/judgeSense/labels/good%20first%20issue).
