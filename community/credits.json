@@ -163,5 +163,10 @@
     "github": "santhil-cyber",
     "what": "Scorer creates missing folders for the JSON report",
     "link": "https://github.com/rohithreddybc/judgeSense/pull/107"
+  },
+  {
+    "github": "santhil-cyber",
+    "what": "suggest can skip models that are too big",
+    "link": "https://github.com/rohithreddybc/judgeSense/pull/109"
   }
 ]
