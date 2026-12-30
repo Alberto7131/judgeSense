@@ -178,5 +178,10 @@
     "github": "santhil-cyber",
     "what": "suggest prints the model list as JSON",
     "link": "https://github.com/rohithreddybc/judgeSense/pull/110"
+  },
+  {
+    "github": "AnirudhC745",
+    "what": "Scorer stops on a CSV row with too many columns",
+    "link": "https://github.com/rohithreddybc/judgeSense/pull/116"
   }
 ]

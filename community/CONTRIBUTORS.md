@@ -4,6 +4,7 @@
 |---|---|---|---|---|---|
 | [Aaryandaksh007](https://github.com/Aaryandaksh007) | not given |  | 1 | 0 | [muse-spark-1.3--aaryandaksh007--s2](results/muse-spark-1.3--aaryandaksh007--s2/), [Community tool says how to install numpy](https://github.com/rohithreddybc/judgeSense/pull/65) |
 | [ame-ml-ai](https://github.com/ame-ml-ai) |  |  | 0 | 0 | [Scorer output readable when saved to a file on Windows](https://github.com/rohithreddybc/judgeSense/pull/62) |
+| [AnirudhC745](https://github.com/AnirudhC745) |  |  | 0 | 0 | [Scorer stops on a CSV row with too many columns](https://github.com/rohithreddybc/judgeSense/pull/116) |
 | [arry043](https://github.com/arry043) |  |  | 0 | 0 | [Scorer accepts files saved with a UTF-8 byte order mark](https://github.com/rohithreddybc/judgeSense/pull/77) |
 | [beartester34](https://github.com/beartester34) |  | firstlightdog.com | 1 | 0 | [qwen3-8b--beartester34--s1](results/qwen3-8b--beartester34--s1/), [Community reviewer](https://github.com/rohithreddybc/judgeSense/issues/2), [Independent rerun that led to a correction in ERRATA.md](https://github.com/rohithreddybc/judgeSense/issues/2) |
 | [borasarii](https://github.com/borasarii) |  |  | 0 | 0 | [Scorer now reports duplicate pair&#95;ids](https://github.com/rohithreddybc/judgeSense/pull/16) |
