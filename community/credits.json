@@ -68,5 +68,10 @@
     "github": "arry043",
     "what": "Scorer accepts files saved with a UTF-8 byte order mark",
     "link": "https://github.com/rohithreddybc/judgeSense/pull/77"
+  },
+  {
+    "github": "Tushar7777op",
+    "what": "Scorer refuses a folder given to --json",
+    "link": "https://github.com/rohithreddybc/judgeSense/pull/80"
   }
 ]

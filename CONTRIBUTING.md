@@ -13,10 +13,11 @@ If your AI says it can't open links, open [this text](community/ask/s1w2.txt), p
 
 ### Contributors
 
-**12 people have joined so far.**
+**13 people have joined so far.**
 
 | | Person | University or company | Added |
 |---|---|---|---|
+| <img src="https://github.com/Tushar7777op.png?size=64" width="32" alt=""> | [Tushar7777op](https://github.com/Tushar7777op) |  | [code or docs #80](https://github.com/rohithreddybc/judgeSense/pull/80) |
 | <img src="https://github.com/arry043.png?size=64" width="32" alt=""> | [arry043](https://github.com/arry043) |  | [code or docs #77](https://github.com/rohithreddybc/judgeSense/pull/77) |
 | <img src="https://github.com/shubham17290.png?size=64" width="32" alt=""> | [shubham17290](https://github.com/shubham17290) |  | [code or docs #68](https://github.com/rohithreddybc/judgeSense/pull/68), [code or docs #76](https://github.com/rohithreddybc/judgeSense/pull/76) |
 | <img src="https://github.com/tommie-04.png?size=64" width="32" alt=""> | [tommie-04](https://github.com/tommie-04) |  | [code or docs #73](https://github.com/rohithreddybc/judgeSense/pull/73) |
