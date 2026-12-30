@@ -4,7 +4,7 @@ Everything merged from people other than the maintainer. This page updates itsel
 
 | Merged | People | Runs | Code or docs |
 |---|---|---|---|
-| 8 | 7 | 2 | 6 |
+| 9 | 8 | 2 | 7 |
 
 | # | Date (UTC) | Person | Kind | What | Link |
 |---|---|---|---|---|---|
@@ -16,5 +16,6 @@ Everything merged from people other than the maintainer. This page updates itsel
 | 6 | 2026-12-30 | [SuNeK9](https://github.com/SuNeK9) | code or docs | Reject directory arguments in the JudgeSense scorer | [#58](https://github.com/rohithreddybc/judgeSense/pull/58) |
 | 7 | 2026-12-30 | [Zenerplayz](https://github.com/Zenerplayz) | code or docs | Report per-task pair outcomes in the public scorer | [#61](https://github.com/rohithreddybc/judgeSense/pull/61) |
 | 8 | 2026-12-30 | [ModiVanshN](https://github.com/ModiVanshN) | code or docs | Fail public scorer when no benchmark predictions match | [#64](https://github.com/rohithreddybc/judgeSense/pull/64) |
+| 9 | 2026-12-30 | [Aaryandaksh007](https://github.com/Aaryandaksh007) | code or docs | Community tool: say how to install numpy when it's missing | [#65](https://github.com/rohithreddybc/judgeSense/pull/65) |
 
 Want to be next? [Add a run](../CONTRIBUTE_WITH_AI.md) or pick a [starter issue](https://github.com/rohithreddybc/judgeSense/labels/good%20first%20issue).

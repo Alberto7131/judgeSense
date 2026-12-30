@@ -2,6 +2,7 @@
 
 | Contributor | University | Company | Runs | Reproductions | Links |
 |---|---|---|---|---|---|
+| [Aaryandaksh007](https://github.com/Aaryandaksh007) |  |  | 0 | 0 | [Community tool says how to install numpy](https://github.com/rohithreddybc/judgeSense/pull/65) |
 | [beartester34](https://github.com/beartester34) |  | firstlightdog.com | 1 | 0 | [qwen3-8b--beartester34--s1](results/qwen3-8b--beartester34--s1/), [Community reviewer](https://github.com/rohithreddybc/judgeSense/issues/2), [Independent rerun that led to a correction in ERRATA.md](https://github.com/rohithreddybc/judgeSense/issues/2) |
 | [borasarii](https://github.com/borasarii) |  |  | 0 | 0 | [Scorer now reports duplicate pair&#95;ids](https://github.com/rohithreddybc/judgeSense/pull/16) |
 | [crypto09killer](https://github.com/crypto09killer) |  |  | 0 | 0 | [Scorer shows how many rows have repeats and warns when only some do](https://github.com/rohithreddybc/judgeSense/pull/55) |
