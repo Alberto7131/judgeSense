@@ -4,7 +4,7 @@ Everything merged from people other than the maintainer. This page updates itsel
 
 | Merged | People | Runs | Code or docs |
 |---|---|---|---|
-| 24 | 18 | 4 | 20 |
+| 25 | 18 | 4 | 21 |
 
 | # | Date (UTC) | Person | Kind | What | Link |
 |---|---|---|---|---|---|
@@ -32,5 +32,6 @@ Everything merged from people other than the maintainer. This page updates itsel
 | 22 | 2026-12-30 | [devyansh7887](https://github.com/devyansh7887) | code or docs | Trim prediction pair IDs before lookup and duplicate detection | [#94](https://github.com/rohithreddybc/judgeSense/pull/94) |
 | 23 | 2026-12-30 | [ame-ml-ai](https://github.com/ame-ml-ai) | code or docs | Keep redirected scorer output readable on cp1252 streams | [#62](https://github.com/rohithreddybc/judgeSense/pull/62) |
 | 24 | 2026-12-30 | [Prjhage](https://github.com/Prjhage) | code or docs | Accept whole decimal scores for coherence without rounding | [#95](https://github.com/rohithreddybc/judgeSense/pull/95) |
+| 25 | 2026-12-30 | [devyansh7887](https://github.com/devyansh7887) | code or docs | Run JudgeSense shares through OpenCode | [#98](https://github.com/rohithreddybc/judgeSense/pull/98) |
 
 Want to be next? [Add a run](../CONTRIBUTE_WITH_AI.md) or pick a [starter issue](https://github.com/rohithreddybc/judgeSense/labels/good%20first%20issue).
