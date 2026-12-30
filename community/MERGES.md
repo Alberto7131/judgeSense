@@ -4,7 +4,7 @@ Everything merged from people other than the maintainer. This page updates itsel
 
 | Merged | People | Runs | Code or docs |
 |---|---|---|---|
-| 22 | 17 | 4 | 18 |
+| 23 | 18 | 4 | 19 |
 
 | # | Date (UTC) | Person | Kind | What | Link |
 |---|---|---|---|---|---|
@@ -30,5 +30,6 @@ Everything merged from people other than the maintainer. This page updates itsel
 | 20 | 2026-12-30 | [Enrilefty](https://github.com/Enrilefty) | run | Community run: antigravity-default--enrilefty--s1 | [#92](https://github.com/rohithreddybc/judgeSense/pull/92) |
 | 21 | 2026-12-30 | [dkren821](https://github.com/dkren821) | code or docs | Reject a missing root before writing community prompts | [#90](https://github.com/rohithreddybc/judgeSense/pull/90) |
 | 22 | 2026-12-30 | [devyansh7887](https://github.com/devyansh7887) | code or docs | Trim prediction pair IDs before lookup and duplicate detection | [#94](https://github.com/rohithreddybc/judgeSense/pull/94) |
+| 23 | 2026-12-30 | [ame-ml-ai](https://github.com/ame-ml-ai) | code or docs | Keep redirected scorer output readable on cp1252 streams | [#62](https://github.com/rohithreddybc/judgeSense/pull/62) |
 
 Want to be next? [Add a run](../CONTRIBUTE_WITH_AI.md) or pick a [starter issue](https://github.com/rohithreddybc/judgeSense/labels/good%20first%20issue).

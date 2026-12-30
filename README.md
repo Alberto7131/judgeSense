@@ -17,10 +17,11 @@ If your AI says it can't open links, open [this text](community/ask/s1w2.txt), p
 
 ### Contributors
 
-**17 people have joined so far.**
+**18 people have joined so far.**
 
 | | Person | University or company | Added |
 |---|---|---|---|
+| <img src="https://github.com/ame-ml-ai.png?size=64" width="32" alt=""> | [ame-ml-ai](https://github.com/ame-ml-ai) |  | [code or docs #62](https://github.com/rohithreddybc/judgeSense/pull/62) |
 | <img src="https://github.com/devyansh7887.png?size=64" width="32" alt=""> | [devyansh7887](https://github.com/devyansh7887) |  | [code or docs #94](https://github.com/rohithreddybc/judgeSense/pull/94) |
 | <img src="https://github.com/dkren821.png?size=64" width="32" alt=""> | [dkren821](https://github.com/dkren821) |  | [code or docs #90](https://github.com/rohithreddybc/judgeSense/pull/90) |
 | <img src="https://github.com/Enrilefty.png?size=64" width="32" alt=""> | [Enrilefty](https://github.com/Enrilefty) |  | [code or docs #86](https://github.com/rohithreddybc/judgeSense/pull/86), [code or docs #91](https://github.com/rohithreddybc/judgeSense/pull/91), [run #92](https://github.com/rohithreddybc/judgeSense/pull/92) |

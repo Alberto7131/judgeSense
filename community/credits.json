@@ -98,5 +98,10 @@
     "github": "devyansh7887",
     "what": "Scorer accepts pair_ids with spaces around them",
     "link": "https://github.com/rohithreddybc/judgeSense/pull/94"
+  },
+  {
+    "github": "ame-ml-ai",
+    "what": "Scorer output readable when saved to a file on Windows",
+    "link": "https://github.com/rohithreddybc/judgeSense/pull/62"
   }
 ]
