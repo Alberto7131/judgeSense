@@ -93,5 +93,10 @@
     "github": "dkren821",
     "what": "prompts refuses a folder that doesn't exist",
     "link": "https://github.com/rohithreddybc/judgeSense/pull/90"
+  },
+  {
+    "github": "devyansh7887",
+    "what": "Scorer accepts pair_ids with spaces around them",
+    "link": "https://github.com/rohithreddybc/judgeSense/pull/94"
   }
 ]
