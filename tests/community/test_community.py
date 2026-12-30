@@ -268,6 +268,25 @@ def test_no_numpy_needed(server, tmp_path):
     assert p.returncode == 0, p.stderr
 
 
+def test_score_and_board_say_how_to_install_numpy(tmp_path):
+    folder = make(tmp_path, share=1)
+    for k in (2, 3, 4):
+        make(tmp_path, share=k, seed=k)
+    code = ("import sys; sys.modules['numpy'] = None; sys.path.insert(0, sys.argv[1])\n"
+            "from judgesense_community import __main__ as cli\n"
+            "assert cli.main(['validate', sys.argv[3]]) == 0\n"
+            "print(cli.main(['score', sys.argv[3]]))\n"
+            "print(cli.main(['board', '--root', sys.argv[2]]))\n")
+    p = subprocess.run([sys.executable, "-B", "-c", code, str(ROOT), str(tmp_path), str(folder)],
+                       capture_output=True, text=True, timeout=60)
+    assert p.returncode == 0, p.stderr
+    assert p.stdout.splitlines()[-2:] == ["1", "1"]
+    lines = p.stderr.strip().splitlines()
+    assert len(lines) == 2
+    assert all("needs numpy" in line and "python -m pip install numpy" in line
+               for line in lines)
+
+
 def test_next_share(tmp_path):
     make(tmp_path, share=1)
     titles = ["Community run: fake-1b--bob--s2", "Community run: other-fake-1b--bob--s3"]

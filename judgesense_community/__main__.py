@@ -178,6 +178,12 @@ def main(argv=None) -> int:
             print(f"{len(data['runs'])} community run(s). Wrote {(Path(a.root) / 'community').as_posix()}/")
         elif a.command == "submit":
             submit.submit(a.path, a.yes)
+    except ModuleNotFoundError as e:
+        if a.command not in ("score", "board") or e.name != "numpy":
+            raise
+        print("ERROR: this command needs numpy. Install it with: "
+              "python -m pip install numpy", file=sys.stderr)
+        return 1
     except run.Missing as e:
         print(f"Next step: {e}", file=sys.stderr)
         return 2
