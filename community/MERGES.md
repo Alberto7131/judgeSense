@@ -4,7 +4,7 @@ Everything merged from people other than the maintainer. This page updates itsel
 
 | Merged | People | Runs | Code or docs |
 |---|---|---|---|
-| 11 | 10 | 2 | 9 |
+| 12 | 11 | 2 | 10 |
 
 | # | Date (UTC) | Person | Kind | What | Link |
 |---|---|---|---|---|---|
@@ -19,5 +19,6 @@ Everything merged from people other than the maintainer. This page updates itsel
 | 9 | 2026-12-30 | [Aaryandaksh007](https://github.com/Aaryandaksh007) | code or docs | Community tool: say how to install numpy when it's missing | [#65](https://github.com/rohithreddybc/judgeSense/pull/65) |
 | 10 | 2026-12-30 | [shubham17290](https://github.com/shubham17290) | code or docs | Report rows with no pair&#95;id separately from unknown pair&#95;ids | [#68](https://github.com/rohithreddybc/judgeSense/pull/68) |
 | 11 | 2026-12-30 | [Prjhage](https://github.com/Prjhage) | code or docs | Reject missing --root folders in the board command | [#71](https://github.com/rohithreddybc/judgeSense/pull/71) |
+| 12 | 2026-12-30 | [tommie-04](https://github.com/tommie-04) | code or docs | Fix scorer CLI validation for nonpositive bootstrap counts | [#73](https://github.com/rohithreddybc/judgeSense/pull/73) |
 
 Want to be next? [Add a run](../CONTRIBUTE_WITH_AI.md) or pick a [starter issue](https://github.com/rohithreddybc/judgeSense/labels/good%20first%20issue).

@@ -12,4 +12,5 @@
 | [rohithreddybc](https://github.com/rohithreddybc) | not given |  | 1 | 0 | [haiku--rohithreddybc--s1](results/haiku--rohithreddybc--s1/) |
 | [shubham17290](https://github.com/shubham17290) |  |  | 0 | 0 | [Scorer counts rows with no pair&#95;id separately](https://github.com/rohithreddybc/judgeSense/pull/68) |
 | [SuNeK9](https://github.com/SuNeK9) |  |  | 0 | 0 | [Scorer gives a clear message when given a folder](https://github.com/rohithreddybc/judgeSense/pull/58) |
+| [tommie-04](https://github.com/tommie-04) |  |  | 0 | 0 | [Scorer refuses a bootstrap count below 1](https://github.com/rohithreddybc/judgeSense/pull/73) |
 | [Zenerplayz](https://github.com/Zenerplayz) |  |  | 0 | 0 | [Scorer separates changed answers from unreadable ones](https://github.com/rohithreddybc/judgeSense/pull/61) |
