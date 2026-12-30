@@ -78,5 +78,10 @@
     "github": "Imraanabdalla",
     "what": "Scorer reports rows missing decision_a or decision_b",
     "link": "https://github.com/rohithreddybc/judgeSense/pull/82"
+  },
+  {
+    "github": "Enrilefty",
+    "what": "Scorer reports rows with a repeat for only one wording",
+    "link": "https://github.com/rohithreddybc/judgeSense/pull/86"
   }
 ]
