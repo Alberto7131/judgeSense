@@ -4,7 +4,7 @@ Everything merged from people other than the maintainer. This page updates itsel
 
 | Merged | People | Runs | Code or docs |
 |---|---|---|---|
-| 30 | 20 | 5 | 25 |
+| 31 | 20 | 5 | 26 |
 
 | # | Date (UTC) | Person | Kind | What | Link |
 |---|---|---|---|---|---|
@@ -38,5 +38,6 @@ Everything merged from people other than the maintainer. This page updates itsel
 | 28 | 2026-12-30 | [Sinan2114](https://github.com/Sinan2114) | code or docs | Report input lines for the first three unknown pair IDs | [#103](https://github.com/rohithreddybc/judgeSense/pull/103) |
 | 29 | 2026-12-30 | [todos125m](https://github.com/todos125m) | code or docs | Record normalized dataset hashes in scorer JSON | [#102](https://github.com/rohithreddybc/judgeSense/pull/102) |
 | 30 | 2026-12-30 | [Sinan2114](https://github.com/Sinan2114) | code or docs | Score CSV predictions alongside JSON Lines | [#104](https://github.com/rohithreddybc/judgeSense/pull/104) |
+| 31 | 2026-12-30 | [Sinan2114](https://github.com/Sinan2114) | code or docs | Add Turkish instructions to the mobile contribution page | [#105](https://github.com/rohithreddybc/judgeSense/pull/105) |
 
 Want to be next? [Add a run](../CONTRIBUTE_WITH_AI.md) or pick a [starter issue](https://github.com/rohithreddybc/judgeSense/labels/good%20first%20issue).
