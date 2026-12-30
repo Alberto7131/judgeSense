@@ -123,5 +123,10 @@
     "github": "Sinan2114",
     "what": "Scorer shows lines of unknown pair ids",
     "link": "https://github.com/rohithreddybc/judgeSense/pull/103"
+  },
+  {
+    "github": "todos125m",
+    "what": "Dataset hashes in the scorer's JSON report",
+    "link": "https://github.com/rohithreddybc/judgeSense/pull/102"
   }
 ]
