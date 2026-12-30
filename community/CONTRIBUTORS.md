@@ -8,6 +8,7 @@
 | [crypto09killer](https://github.com/crypto09killer) |  |  | 0 | 0 | [Scorer shows how many rows have repeats and warns when only some do](https://github.com/rohithreddybc/judgeSense/pull/55) |
 | [ModiVanshN](https://github.com/ModiVanshN) |  |  | 0 | 0 | [Scorer explains why nothing was scored](https://github.com/rohithreddybc/judgeSense/pull/64) |
 | [neilangelomartinez](https://github.com/neilangelomartinez) | not given |  | 0 | 0 | [Scorer names the broken line in a predictions file](https://github.com/rohithreddybc/judgeSense/pull/46), [answer set gpt-6.3-astra, s1w1](https://github.com/rohithreddybc/judgeSense/issues/47) |
+| [Prjhage](https://github.com/Prjhage) |  |  | 0 | 0 | [Board refuses a folder that doesn't exist](https://github.com/rohithreddybc/judgeSense/pull/71) |
 | [rohithreddybc](https://github.com/rohithreddybc) | not given |  | 1 | 0 | [haiku--rohithreddybc--s1](results/haiku--rohithreddybc--s1/) |
 | [shubham17290](https://github.com/shubham17290) |  |  | 0 | 0 | [Scorer counts rows with no pair&#95;id separately](https://github.com/rohithreddybc/judgeSense/pull/68) |
 | [SuNeK9](https://github.com/SuNeK9) |  |  | 0 | 0 | [Scorer gives a clear message when given a folder](https://github.com/rohithreddybc/judgeSense/pull/58) |

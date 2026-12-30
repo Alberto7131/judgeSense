@@ -48,5 +48,10 @@
     "github": "shubham17290",
     "what": "Scorer counts rows with no pair_id separately",
     "link": "https://github.com/rohithreddybc/judgeSense/pull/68"
+  },
+  {
+    "github": "Prjhage",
+    "what": "Board refuses a folder that doesn't exist",
+    "link": "https://github.com/rohithreddybc/judgeSense/pull/71"
   }
 ]
