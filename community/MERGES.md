@@ -4,7 +4,7 @@ Everything merged from people other than the maintainer. This page updates itsel
 
 | Merged | People | Runs | Code or docs |
 |---|---|---|---|
-| 20 | 15 | 4 | 16 |
+| 21 | 16 | 4 | 17 |
 
 | # | Date (UTC) | Person | Kind | What | Link |
 |---|---|---|---|---|---|
@@ -28,5 +28,6 @@ Everything merged from people other than the maintainer. This page updates itsel
 | 18 | 2026-12-30 | [Enrilefty](https://github.com/Enrilefty) | code or docs | Report one-sided repeat coverage in scorer output | [#86](https://github.com/rohithreddybc/judgeSense/pull/86) |
 | 19 | 2026-12-30 | [Enrilefty](https://github.com/Enrilefty) | code or docs | Run a share through Antigravity CLI | [#91](https://github.com/rohithreddybc/judgeSense/pull/91) |
 | 20 | 2026-12-30 | [Enrilefty](https://github.com/Enrilefty) | run | Community run: antigravity-default--enrilefty--s1 | [#92](https://github.com/rohithreddybc/judgeSense/pull/92) |
+| 21 | 2026-12-30 | [dkren821](https://github.com/dkren821) | code or docs | Reject a missing root before writing community prompts | [#90](https://github.com/rohithreddybc/judgeSense/pull/90) |
 
 Want to be next? [Add a run](../CONTRIBUTE_WITH_AI.md) or pick a [starter issue](https://github.com/rohithreddybc/judgeSense/labels/good%20first%20issue).

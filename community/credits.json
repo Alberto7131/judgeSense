@@ -88,5 +88,10 @@
     "github": "Enrilefty",
     "what": "Antigravity CLI adapter",
     "link": "https://github.com/rohithreddybc/judgeSense/pull/91"
+  },
+  {
+    "github": "dkren821",
+    "what": "prompts refuses a folder that doesn't exist",
+    "link": "https://github.com/rohithreddybc/judgeSense/pull/90"
   }
 ]
