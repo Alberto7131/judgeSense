@@ -120,7 +120,7 @@ def _pair_outcomes(recs: list[dict]) -> dict[str, int]:
     return counts
 
 
-def _predictions(pred_path: Path):
+def _read_predictions(pred_path: Path):
     with pred_path.open(encoding="utf-8-sig", newline="") as stream:
         if pred_path.suffix.lower() == ".csv":
             rows = csv.DictReader(stream)
@@ -152,6 +152,22 @@ def _predictions(pred_path: Path):
                     f"expected a JSON object in {pred_path}: line {line_no}"
                 )
             yield line_no, row
+
+
+def _predictions(pred_path: Path):
+    """Yield (line_no, row) from a predictions file.
+
+    Older PowerShell ``>`` redirection saves UTF-16, so a decode traceback is
+    the first thing a Windows contributor can hit; it does not tell them how
+    to fix their file, so exit with a one-line message instead.
+    """
+    try:
+        yield from _read_predictions(pred_path)
+    except UnicodeDecodeError:
+        raise SystemExit(
+            f"{pred_path} is not valid UTF-8; "
+            "the file must be saved as UTF-8."
+        ) from None
 
 
 def score(pred_path: Path, only_task: Optional[str] = None,
