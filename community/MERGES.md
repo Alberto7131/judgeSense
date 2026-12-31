@@ -4,7 +4,7 @@ Everything merged from people other than the maintainer. This page updates itsel
 
 | Merged | People | Runs | Code or docs |
 |---|---|---|---|
-| 46 | 29 | 5 | 41 |
+| 47 | 30 | 5 | 42 |
 
 | # | Date (UTC) | Person | Kind | What | Link |
 |---|---|---|---|---|---|
@@ -54,5 +54,6 @@ Everything merged from people other than the maintainer. This page updates itsel
 | 44 | 2026-12-31 | [abhisheksingh063](https://github.com/abhisheksingh063) | code or docs | Tell the user to save predictions as UTF-8 instead of a decode traceback | [#75](https://github.com/rohithreddybc/judgeSense/pull/75) |
 | 45 | 2026-12-31 | [rashidshaik87212-art](https://github.com/rashidshaik87212-art) | code or docs | Reject --max-gb values of zero or less in suggest | [#131](https://github.com/rohithreddybc/judgeSense/pull/131) |
 | 46 | 2026-12-31 | [Alberto7131](https://github.com/Alberto7131) | code or docs | fix: show clear UTF-8 error message in check&#95;my&#95;judge.py | [#132](https://github.com/rohithreddybc/judgeSense/pull/132) |
+| 47 | 2026-12-31 | [dzdzer327](https://github.com/dzdzer327) | code or docs | Print community scores as an aligned table | [#136](https://github.com/rohithreddybc/judgeSense/pull/136) |
 
 Want to be next? [Add a run](../CONTRIBUTE_WITH_AI.md) or pick a [starter issue](https://github.com/rohithreddybc/judgeSense/labels/good%20first%20issue).
