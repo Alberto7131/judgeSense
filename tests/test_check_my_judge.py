@@ -273,3 +273,16 @@ def test_all_blank_rows_reports_zero_kappa_rows(tmp_path):
     assert result["kappa_rows"] == 0
     report = cmj.format_report(result)
     assert "Cohen's kappa: n/a (0/2 non-blank rows)" in report
+
+
+def test_non_utf8_csv_exits_with_clear_message(tmp_path):
+    csv_path = tmp_path / "latin1.csv"
+    csv_path.write_bytes(b"item_id,decision_a,decision_b\ncaf\xe9,pass,fail\n")
+
+    with pytest.raises(SystemExit) as excinfo:
+        cmj.check_csv(csv_path)
+
+    msg = str(excinfo.value)
+    assert str(csv_path) in msg
+    assert "UTF-8" in msg
+    assert "\n" not in msg
