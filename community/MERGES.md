@@ -4,7 +4,7 @@ Everything merged from people other than the maintainer. This page updates itsel
 
 | Merged | People | Runs | Code or docs |
 |---|---|---|---|
-| 42 | 25 | 5 | 37 |
+| 43 | 26 | 5 | 38 |
 
 | # | Date (UTC) | Person | Kind | What | Link |
 |---|---|---|---|---|---|
@@ -50,5 +50,6 @@ Everything merged from people other than the maintainer. This page updates itsel
 | 40 | 2026-12-30 | [AnirudhC745](https://github.com/AnirudhC745) | code or docs | Scorer: reject CSV rows with extra columns | [#116](https://github.com/rohithreddybc/judgeSense/pull/116) |
 | 41 | 2026-12-30 | [AnirudhC745](https://github.com/AnirudhC745) | code or docs | Add check&#95;my&#95;judge.py to test prompt sensitivity on user CSVs | [#120](https://github.com/rohithreddybc/judgeSense/pull/120) |
 | 42 | 2026-12-30 | [surya57596](https://github.com/surya57596) | code or docs | Scorer: count blank and null decisions in missing-answer diagnostic | [#123](https://github.com/rohithreddybc/judgeSense/pull/123) |
+| 43 | 2026-12-31 | [youssef061204](https://github.com/youssef061204) | code or docs | Scorer: clear message when a line isn't a JSON object | [#125](https://github.com/rohithreddybc/judgeSense/pull/125) |
 
 Want to be next? [Add a run](../CONTRIBUTE_WITH_AI.md) or pick a [starter issue](https://github.com/rohithreddybc/judgeSense/labels/good%20first%20issue).
