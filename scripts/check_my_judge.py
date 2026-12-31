@@ -85,34 +85,40 @@ def normalize_label(raw: Optional[str]) -> Optional[str]:
 
 
 def _load_rows(csv_path: Path) -> List[dict]:
-    with csv_path.open(encoding="utf-8-sig", newline="") as stream:
-        rows = csv.DictReader(stream)
-        required = {"item_id", "decision_a", "decision_b"}
-        if not required.issubset(rows.fieldnames or []):
-            raise SystemExit(
-                "CSV requires item_id, decision_a and decision_b headers"
-            )
-        parsed: List[dict] = []
-        for row in rows:
-            if None in row:
+    try:
+        with csv_path.open(encoding="utf-8-sig", newline="") as stream:
+            rows = csv.DictReader(stream)
+            required = {"item_id", "decision_a", "decision_b"}
+            if not required.issubset(rows.fieldnames or []):
                 raise SystemExit(
-                    f"CSV row on line {rows.line_num} has more values than the header"
+                    "CSV requires item_id, decision_a and decision_b headers"
                 )
-            item_id = (row.get("item_id") or "").strip()
-            if not item_id:
-                raise SystemExit(
-                    f"CSV row on line {rows.line_num} has a blank item_id"
-                )
-            rec: dict = {
-                "item_id": item_id,
-                "decision_a": normalize_label(row.get("decision_a")),
-                "decision_b": normalize_label(row.get("decision_b")),
-            }
-            for field in ("decision_a_repeat", "decision_b_repeat"):
-                val = normalize_label(row.get(field))
-                if val is not None:
-                    rec[field] = val
-            parsed.append(rec)
+            parsed: List[dict] = []
+            for row in rows:
+                if None in row:
+                    raise SystemExit(
+                        f"CSV row on line {rows.line_num} has more values than the header"
+                    )
+                item_id = (row.get("item_id") or "").strip()
+                if not item_id:
+                    raise SystemExit(
+                        f"CSV row on line {rows.line_num} has a blank item_id"
+                    )
+                rec: dict = {
+                    "item_id": item_id,
+                    "decision_a": normalize_label(row.get("decision_a")),
+                    "decision_b": normalize_label(row.get("decision_b")),
+                }
+                for field in ("decision_a_repeat", "decision_b_repeat"):
+                    val = normalize_label(row.get(field))
+                    if val is not None:
+                        rec[field] = val
+                parsed.append(rec)
+    except UnicodeDecodeError:
+        raise SystemExit(
+            f"{csv_path} is not valid UTF-8; "
+            "the file must be saved as UTF-8."
+        ) from None
     if not parsed:
         raise SystemExit("CSV contains no data rows")
     return parsed
