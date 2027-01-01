@@ -6,6 +6,7 @@ Two logs — one per prompt wording — are matched by sample id and written as:
 
 Unmatched or errored samples are left out of the CSV (since check_my_judge.py
 counts blank decision_a/decision_b cells as disagreements) and listed on stderr.
+Samples that ran but have a blank/NaN decision are kept with an empty cell.
 
     python scripts/inspect_to_check_csv.py wording_a.eval wording_b.eval -o judge.csv
     python scripts/inspect_to_check_csv.py wording_a.eval wording_b.eval \\
@@ -15,6 +16,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import math
 import sys
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
@@ -35,38 +37,50 @@ def _extract_decision(
     *,
     scorer: Optional[str],
     use_output: bool,
+    use_answer: bool,
     label: str,
-) -> Optional[str]:
-    """Extract a single decision string from an EvalSample, or None if missing/blank."""
-    if not use_output and getattr(sample, "scores", None):
-        scores = sample.scores
-        if scorer is not None:
-            if scorer not in scores:
-                available = ", ".join(sorted(scores.keys()))
-                raise ValueError(
-                    f"{label} sample {sample.id!r}: scorer {scorer!r} not found "
-                    f"(available: {available})"
-                )
-            raw = scores[scorer].value
-        elif len(scores) == 1:
-            raw = next(iter(scores.values())).value
-        else:
+) -> str:
+    """Extract a single decision string from an EvalSample, or '' if missing/blank/NaN."""
+    if use_output:
+        output = getattr(sample, "output", None)
+        completion = getattr(output, "completion", None) if output is not None else None
+        if completion is None:
+            return ""
+        return str(completion).strip()
+
+    scores = getattr(sample, "scores", None)
+    if not scores:
+        raise ValueError(
+            f"{label} sample {sample.id!r} has no scores; "
+            "pass --use-output to read raw model completions"
+        )
+
+    if scorer is not None:
+        if scorer not in scores:
             available = ", ".join(sorted(scores.keys()))
             raise ValueError(
-                f"{label} sample {sample.id!r} has multiple scorers ({available}); "
-                "pass --scorer NAME or --use-output"
+                f"{label} sample {sample.id!r}: scorer {scorer!r} not found "
+                f"(available: {available})"
             )
-        if raw is None:
-            return None
-        text = str(raw).strip()
-        return text or None
+        score_obj = scores[scorer]
+    elif len(scores) == 1:
+        score_obj = next(iter(scores.values()))
+    else:
+        available = ", ".join(sorted(scores.keys()))
+        raise ValueError(
+            f"{label} sample {sample.id!r} has multiple scorers ({available}); "
+            "pass --scorer NAME or --use-output"
+        )
 
-    output = getattr(sample, "output", None)
-    completion = getattr(output, "completion", None) if output is not None else None
-    if completion is None:
-        return None
-    text = str(completion).strip()
-    return text or None
+    raw = getattr(score_obj, "answer", None) if use_answer else score_obj.value
+    if raw is None:
+        return ""
+    if isinstance(raw, float) and math.isnan(raw):
+        return ""
+    text = str(raw).strip()
+    if text.lower() == "nan":
+        return ""
+    return text
 
 
 def _read_arm(
@@ -74,6 +88,7 @@ def _read_arm(
     *,
     scorer: Optional[str],
     use_output: bool,
+    use_answer: bool,
     label: str,
 ) -> Tuple[Dict[str, str], Dict[str, str], List[str], int]:
     """Read one Inspect log into (epoch1, epoch2, skipped_messages, max_epoch)."""
@@ -94,11 +109,8 @@ def _read_arm(
             continue
 
         decision = _extract_decision(
-            sample, scorer=scorer, use_output=use_output, label=label
+            sample, scorer=scorer, use_output=use_output, use_answer=use_answer, label=label
         )
-        if decision is None:
-            skipped.append(f"{label} sample {sid!r} (epoch {epoch}): blank or missing decision")
-            continue
 
         if epoch == 1:
             if sid in epoch1:
@@ -123,13 +135,17 @@ def convert_logs(
     repeat_b: Optional[Path] = None,
     scorer: Optional[str] = None,
     use_output: bool = False,
+    use_answer: bool = False,
 ) -> Tuple[int, List[str]]:
     """Convert Inspect logs to a check_my_judge CSV; return (row_count, warnings)."""
+    if use_output and use_answer:
+        raise ValueError("pass either --use-output or --use-answer, not both")
+
     a_ep1, a_ep2, warnings, a_max_ep = _read_arm(
-        log_a, scorer=scorer, use_output=use_output, label="log_a"
+        log_a, scorer=scorer, use_output=use_output, use_answer=use_answer, label="log_a"
     )
     b_ep1, b_ep2, b_warnings, b_max_ep = _read_arm(
-        log_b, scorer=scorer, use_output=use_output, label="log_b"
+        log_b, scorer=scorer, use_output=use_output, use_answer=use_answer, label="log_b"
     )
     warnings.extend(b_warnings)
 
@@ -149,14 +165,14 @@ def convert_logs(
 
     if repeat_a is not None:
         ra_ep1, _, ra_warn, _ = _read_arm(
-            repeat_a, scorer=scorer, use_output=use_output, label="repeat_a"
+            repeat_a, scorer=scorer, use_output=use_output, use_answer=use_answer, label="repeat_a"
         )
         rep_a = ra_ep1
         warnings.extend(ra_warn)
 
     if repeat_b is not None:
         rb_ep1, _, rb_warn, _ = _read_arm(
-            repeat_b, scorer=scorer, use_output=use_output, label="repeat_b"
+            repeat_b, scorer=scorer, use_output=use_output, use_answer=use_answer, label="repeat_b"
         )
         rep_b = rb_ep1
         warnings.extend(rb_warn)
@@ -219,6 +235,11 @@ def main(argv: Optional[List[str]] = None) -> int:
         action="store_true",
         help="Use raw sample.output.completion instead of sample.scores",
     )
+    parser.add_argument(
+        "--use-answer",
+        action="store_true",
+        help="Use score.answer instead of score.value (when the judge is the model being tested)",
+    )
     args = parser.parse_args(argv)
 
     try:
@@ -230,6 +251,7 @@ def main(argv: Optional[List[str]] = None) -> int:
             repeat_b=args.repeat_b,
             scorer=args.scorer,
             use_output=args.use_output,
+            use_answer=args.use_answer,
         )
     except (ValueError, OSError) as exc:
         print(f"ERROR: {exc}", file=sys.stderr)

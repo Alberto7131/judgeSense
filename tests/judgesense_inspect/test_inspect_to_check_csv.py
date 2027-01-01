@@ -155,3 +155,42 @@ def test_multi_scorer_and_use_output(tmp_path: Path, capsys) -> None:
         rows = list(csv.DictReader(f))
     assert rows[0]["decision_a"] == "pass"
     assert rows[0]["decision_b"] == "fail"
+
+
+def test_use_answer_distinguishes_wrong_answers(tmp_path: Path) -> None:
+    log_a = _make_log(tmp_path, "a.eval", {"i1": "wrong_one"})
+    log_b = _make_log(tmp_path, "b.eval", {"i1": "wrong_two"})
+    out_csv = tmp_path / "ans.csv"
+    assert converter.main([str(log_a), str(log_b), "--use-answer", "-o", str(out_csv)]) == 0
+    with out_csv.open(encoding="utf-8", newline="") as f:
+        rows = list(csv.DictReader(f))
+    assert rows[0]["decision_a"] == "wrong_one"
+    assert rows[0]["decision_b"] == "wrong_two"
+
+
+def test_no_scores_errors_pointing_to_use_output(tmp_path: Path, capsys) -> None:
+    log_a = _make_log(tmp_path, "a.eval", {"i1": "pass"})
+    log_b = _make_log(tmp_path, "b.eval", {"i1": "pass"})
+    loaded = read_eval_log(log_a, resolve_attachments="full")
+    loaded.samples[0].scores = {}
+    write_eval_log(loaded, log_a)
+
+    out_csv = tmp_path / "noscore.csv"
+    assert converter.main([str(log_a), str(log_b), "-o", str(out_csv)]) == 1
+    assert "--use-output" in capsys.readouterr().err
+
+
+def test_nan_score_kept_as_empty_cell(tmp_path: Path) -> None:
+    log_a = _make_log(tmp_path, "a.eval", {"i1": "pass"})
+    log_b = _make_log(tmp_path, "b.eval", {"i1": "pass"})
+    loaded = read_eval_log(log_a, resolve_attachments="full")
+    loaded.samples[0].scores["exact"] = Score(value=float("nan"))
+    write_eval_log(loaded, log_a)
+
+    out_csv = tmp_path / "nan.csv"
+    assert converter.main([str(log_a), str(log_b), "-o", str(out_csv)]) == 0
+    with out_csv.open(encoding="utf-8", newline="") as f:
+        rows = list(csv.DictReader(f))
+    assert len(rows) == 1
+    assert rows[0]["decision_a"] == ""
+    assert rows[0]["decision_b"] == "C"

@@ -180,6 +180,8 @@ python scripts/inspect_to_check_csv.py wording_a.eval wording_b.eval \
 python scripts/check_my_judge.py judge.csv
 ```
 
+Use the score (default) when the judge is the scorer (like `model_graded_qa`), and pass `--use-answer` when the judge is the model being tested.
+
 See [examples/README.md](examples/README.md) for the hand-worked numbers behind `examples/check_my_judge_sample.csv`. When you include repeat columns (`decision_a_repeat`, `decision_b_repeat`), run them with the **same model version and settings** as the first answers so the repeat baseline measures genuine decoding randomness rather than configuration drift.
 
 ## Dataset
